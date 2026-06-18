@@ -183,8 +183,8 @@ This project is licensed under the MIT License - see the `LICENSE` file for deta
 Feel free to reach out to me through any of the following channels:
 
 - **Email**: [kuzmishahayat@gmail.com](mailto:kuzmishahayat.tech@gmail.com)
-- **LinkedIn**: [linkedin.com/in/aditya-rauniyar-762618297](https://linkedin.com/in/aditya-rauniyar-762618297)
-- **Website**: [adityarauniyar-tech.vercel.app](https://kuzmisha-tech.vercel.app)
+- **LinkedIn**: [linkedin.com/in/kuzmisha](https://linkedin.com/in/kuzmisha)
+- **Website**: [kuzmisha-tech.vercel.app](https://kuzmisha-tech.vercel.app)
 
 ---
 
